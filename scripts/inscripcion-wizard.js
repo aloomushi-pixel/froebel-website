@@ -816,11 +816,12 @@ function sendWizardToWhatsApp() {
 }
 
 /* === NAVIGATION === */
-function scrollWizardIntoView(targetEl) {
+function scrollWizardIntoView(targetEl, options = {}) {
   const el = targetEl || document.getElementById('enrollment-wizard') || document.getElementById('wizard-section');
   if (!el) return;
   const topY = el.getBoundingClientRect().top + window.scrollY - 84;
-  window.scrollTo({ top: Math.max(0, topY), behavior: 'smooth' });
+  const behavior = options && options.instant ? 'auto' : 'smooth';
+  window.scrollTo({ top: Math.max(0, topY), behavior });
 }
 
 async function nextStep() {
@@ -1113,8 +1114,10 @@ function openEnrollmentWizard(preset, options = {}) {
     }
     if (!isAutoFromUrl) {
       trackWizardOpenOnce('Abrir Proceso de Inscripción en Línea');
+      scrollWizardIntoView(wizardSection);
+    } else {
+      requestAnimationFrame(() => scrollWizardIntoView(wizardSection, { instant: true }));
     }
-    scrollWizardIntoView(wizardSection);
   }
 }
 

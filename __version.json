@@ -1,12 +1,11 @@
 {
-  "version": "2.1.94",
-  "cycle": 94,
-  "deployedAt": "2026-11-24T22:08:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Clean Wizard Funnel Telemetry, WCAG 44px Quick Pills & JSON-LD Canonical Offer URLs",
+  "version": "2.1.95",
+  "cycle": 95,
+  "deployedAt": "2026-12-07T10:12:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Zero-CLS Enrollment Wizard Hydration & Hero Pill Reserve",
   "highlights": [
-    "Clean Enrollment Wizard Funnel Telemetry (website/scripts/inscripcion-wizard.js?v=16): Prevented passive auto-open via URL parameters (?inscribir=1 / ?programa= / ?estancia=) from inflating wizard_open metrics, keeping tracking strictly tied to real interactive intent.",
-    "WCAG 2.2 AA 44px Quick-Select Pills & Live Active State (website/scripts/inscripcion-wizard.js?v=16): Upgraded #wizard-quick-grade-pills to min-height:44px, added +Estancia 16:00h (+$1,400), and synchronized aria-pressed/visual state in updateWizardLiveQuote().",
-    "HTTP 200 Guard & Autofill Fix on #inscripcion-form (website/scripts/main.js?v=49): Marked #inscripcion-form with data-ux-custom-submit=\"1\", emitted form_submit only after HTTP 200 OK, read saved.guardian.full_name || saved.guardian.name, and enforced min-height:44px on follow-up WhatsApp CTAs (keeping #froebel-cookie-banner intact).",
-    "Canonical JSON-LD Course.offers.url Hygiene: Replaced 6 parameterized /inscripciones?inscribir=1... URLs inside JSON-LD schemas across /programas, /maternal-bilingue-1-a-3-anos, /preescolar-stem-3-a-6-anos, and /horario-extendido-y-comedor with canonical https://froebelinstituto.com.mx/inscripciones."
+    "CSS Geometry Reserve on #enrollment-wizard (website/inscripciones.html): Reserved 1260px desktop / 1700px mobile minimum height plus overflow-anchor:none on #wizard-section to eliminate layout shift during deferred wizard hydration.",
+    "Hero Pill & Card Pre-Styling (website/inscripciones.html): Matched initial #hero-inscripciones .section-header__label pill geometry and desktop .card min-height (194px) before deferred JS/font execution to remove hero layout shift.",
+    "Instant Deep-Link Scroll on Auto-From-URL (website/scripts/inscripcion-wizard.js?v=17): Updated scrollWizardIntoView() to support instant behavior inside requestAnimationFrame when autoFromUrl is true, preserving smooth scroll on explicit user clicks and keeping all cooldown URLs and SEO metadata untouched."
   ]
 }
