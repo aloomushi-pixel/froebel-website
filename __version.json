@@ -1,11 +1,11 @@
 {
-  "version": "2.1.96",
-  "cycle": 96,
-  "deployedAt": "2026-12-14T19:52:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /programas Anti-Cannibalization CTR Push & Maternal Simulator Dead-Click Hygiene",
+  "version": "2.1.97",
+  "cycle": 97,
+  "deployedAt": "2026-12-14T22:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /horario-extendido-y-comedor SERP Truncation Fix & Simulator Dead-Click Hygiene",
   "highlights": [
-    "/programas SERP Anti-Cannibalization & CTR Push (website/programas.html): Updated 1:1 Title (60c) and Meta Description (152c), WebPage.dateModified (2026-12-14), H2 Kínder accents, data-ux-ignore-dead on summary table and Fit/No-Fit card, plus visible contextual link to unindexed Gustavo A. Madero guide.",
-    "Maternal Simulator Dead-Click Hygiene (website/maternal-bilingue-1-a-3-anos.html): Added data-ux-ignore-dead on #simulador-cuidado-maternal and made #mat-sim-heading focus #mat-sim-edad on click without altering SEO metadata.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod (2026-12-14) for /programas and /maternal-bilingue-1-a-3-anos, and locked /programas until 2027-01-11."
+    "/horario-extendido-y-comedor SERP 1:1 Optimization (website/horario-extendido-y-comedor.html): Fixed 67c truncated title to 61c ('Estancias Educativas Froebel GAM: Horario 18h y Comedor ★ 4.9'), updated 157c description clarifying 07:30h reception and +$1,400/+$1,900 pricing, and set WebPage.dateModified to 2026-12-14.",
+    "Estancia Simulator Dead-Click Hygiene (website/horario-extendido-y-comedor.html): Added data-ux-ignore-dead on the comparison table wrapper card and #calculadora-estancia-aicm, plus click-to-focus binding from #sim-estancia-heading to #sim-grado-main.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-14 for /horario-extendido-y-comedor and locked it until 2027-01-11 (22 ledger entries; 15 URLs active in cooldown)."
   ]
 }
