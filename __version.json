@@ -1,11 +1,11 @@
 {
-  "version": "2.1.95",
-  "cycle": 95,
-  "deployedAt": "2026-12-07T10:12:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Zero-CLS Enrollment Wizard Hydration & Hero Pill Reserve",
+  "version": "2.1.96",
+  "cycle": 96,
+  "deployedAt": "2026-12-14T19:52:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /programas Anti-Cannibalization CTR Push & Maternal Simulator Dead-Click Hygiene",
   "highlights": [
-    "CSS Geometry Reserve on #enrollment-wizard (website/inscripciones.html): Reserved 1260px desktop / 1700px mobile minimum height plus overflow-anchor:none on #wizard-section to eliminate layout shift during deferred wizard hydration.",
-    "Hero Pill & Card Pre-Styling (website/inscripciones.html): Matched initial #hero-inscripciones .section-header__label pill geometry and desktop .card min-height (194px) before deferred JS/font execution to remove hero layout shift.",
-    "Instant Deep-Link Scroll on Auto-From-URL (website/scripts/inscripcion-wizard.js?v=17): Updated scrollWizardIntoView() to support instant behavior inside requestAnimationFrame when autoFromUrl is true, preserving smooth scroll on explicit user clicks and keeping all cooldown URLs and SEO metadata untouched."
+    "/programas SERP Anti-Cannibalization & CTR Push (website/programas.html): Updated 1:1 Title (60c) and Meta Description (152c), WebPage.dateModified (2026-12-14), H2 Kínder accents, data-ux-ignore-dead on summary table and Fit/No-Fit card, plus visible contextual link to unindexed Gustavo A. Madero guide.",
+    "Maternal Simulator Dead-Click Hygiene (website/maternal-bilingue-1-a-3-anos.html): Added data-ux-ignore-dead on #simulador-cuidado-maternal and made #mat-sim-heading focus #mat-sim-edad on click without altering SEO metadata.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod (2026-12-14) for /programas and /maternal-bilingue-1-a-3-anos, and locked /programas until 2027-01-11."
   ]
 }

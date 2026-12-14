@@ -493,11 +493,11 @@
 <p class="card__text"><strong>$3,600 MXN/mes</strong> Pronto Pago e inscripción desde <strong>$3,375 MXN</strong>, con <a href="/horario-extendido-y-comedor">Estancia y Comedor hasta 18:00h</a>.</p>
 </div>
 </div>
-<div id="simulador-cuidado-maternal" data-ux-section="simulador-cuidado-maternal" class="card fade-in" style="margin-top:var(--space-6);padding:var(--space-6);background:linear-gradient(135deg,#f0fdf4 0%,#eff6ff 100%);border:2px solid #86efac;box-shadow:var(--shadow-sm);">
+<div id="simulador-cuidado-maternal" data-ux-section="simulador-cuidado-maternal" data-ux-ignore-dead class="card fade-in" style="margin-top:var(--space-6);padding:var(--space-6);background:linear-gradient(135deg,#f0fdf4 0%,#eff6ff 100%);border:2px solid #86efac;box-shadow:var(--shadow-sm);">
   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:var(--space-3);">
     <div>
       <span style="display:inline-block;background:#dcfce7;color:#166534;padding:3px 10px;border-radius:999px;font-size:0.75rem;font-weight:800;margin-bottom:4px;">🍼 SIMULADOR INTERACTIVO DE ETAPA MATERNAL (12 A 35 MESES)</span>
-      <h3 style="font-size:1.15rem;color:var(--color-primary-dark);margin:0;">Personaliza la rutina diaria, cuidado clínico y colegiatura de tu bebé</h3>
+      <h3 id="mat-sim-heading" style="font-size:1.15rem;color:var(--color-primary-dark);margin:0;cursor:pointer;">Personaliza la rutina diaria, cuidado clínico y colegiatura de tu bebé</h3>
     </div>
     <span style="font-size:0.78rem;font-weight:700;background:#ffffff;border:1px solid #86efac;color:#166534;padding:4px 10px;border-radius:999px;">✓ Ratio 1:8 · Enfermera · CCTV</span>
   </div>
@@ -637,6 +637,10 @@
 
       ageEl.addEventListener('change', function() { syncMaternal(true); });
       horEl.addEventListener('change', function() { syncMaternal(true); });
+      var simHeading = document.getElementById('mat-sim-heading');
+      if (simHeading) {
+        simHeading.addEventListener('click', function() { ageEl.focus(); });
+      }
       if (printBtn) {
         printBtn.addEventListener('click', function() {
           if (window.FroebelUX && !window.FroebelUX.isBot()) {
