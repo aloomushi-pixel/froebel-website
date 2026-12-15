@@ -1,11 +1,11 @@
 {
-  "version": "2.1.97",
-  "cycle": 97,
-  "deployedAt": "2026-12-14T22:05:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /horario-extendido-y-comedor SERP Truncation Fix & Simulator Dead-Click Hygiene",
+  "version": "2.1.98",
+  "cycle": 98,
+  "deployedAt": "2026-12-15T02:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /instalaciones-y-seguridad Fotos Push, CCTV Claim Gate Cleanup & Dead-Click Hygiene",
   "highlights": [
-    "/horario-extendido-y-comedor SERP 1:1 Optimization (website/horario-extendido-y-comedor.html): Fixed 67c truncated title to 61c ('Estancias Educativas Froebel GAM: Horario 18h y Comedor ★ 4.9'), updated 157c description clarifying 07:30h reception and +$1,400/+$1,900 pricing, and set WebPage.dateModified to 2026-12-14.",
-    "Estancia Simulator Dead-Click Hygiene (website/horario-extendido-y-comedor.html): Added data-ux-ignore-dead on the comparison table wrapper card and #calculadora-estancia-aicm, plus click-to-focus binding from #sim-estancia-heading to #sim-grado-main.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-14 for /horario-extendido-y-comedor and locked it until 2027-01-11 (22 ledger entries; 15 URLs active in cooldown)."
+    "/instalaciones-y-seguridad SERP Fotos & Striking Distance Push (website/instalaciones-y-seguridad.html): Updated 1:1 Title to 60c ('Fotos e Instalaciones Jardín de Niños Federico Froebel ★ 4.9'), aligned 158c Description, and updated WebPage.dateModified to 2026-12-15.",
+    "CCTV Claim Gate Cleanup & UX Dead-Click Hygiene (website/instalaciones-y-seguridad.html): Removed all 'CCTV 24/7' and 'Seguridad Total' ambiguities across metadata, FAQPage JSON-LD, protocol cards, checklist, and Fit/No-Fit block, and added data-ux-ignore-dead on protocol table and #verificador-visita-seguridad cards.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 for /instalaciones-y-seguridad and locked it until 2027-01-12 (23 ledger entries; 16 URLs active in cooldown)."
   ]
 }
