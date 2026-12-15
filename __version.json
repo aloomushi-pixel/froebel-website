@@ -1,11 +1,11 @@
 {
-  "version": "2.1.100",
-  "cycle": 100,
-  "deployedAt": "2026-12-15T10:05:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Blog Llanto Page-1 55c CTR Uplift, Pirámide Invertida & Planner Hygiene",
+  "version": "2.1.101",
+  "cycle": 101,
+  "deployedAt": "2026-12-15T14:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Preescolar SEP 59c CTR Push, Cognitive Translation & Simulator Hygiene",
   "highlights": [
-    "Blog Llanto Page-1 CTR & Schema 1:1 Optimization (website/blog/por-que-mi-hijo-llora-al-dejarlo-en-el-kinder.html): Fixed 68c truncated title to 55c ('¿Por qué mi Hijo Llora al Dejarlo en el Kínder? 5 Pasos'), aligned 150c description across Title/OG/Twitter/WebPage/BlogPosting, and updated dateModified to 2026-12-15.",
-    "Pirámide Invertida & Planner Dead-Click Hygiene (website/blog/por-que-mi-hijo-llora-al-dejarlo-en-el-kinder.html): Rewrote lead paragraph (43w direct answer on separation anxiety 1–3w & 30s ritual) and added data-ux-ignore-dead plus click-to-focus on #plan-adaptacion-kinder.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 for /blog/por-que-mi-hijo-llora-al-dejarlo-en-el-kinder.html and locked it until 2027-01-12 (25 ledger entries; 18 URLs active in cooldown)."
+    "Preescolar & Kínder SEP SERP 59c CTR Uplift & 1:1 Schema (website/preescolar-stem-3-a-6-anos.html): Fixed 66c truncated title to 59c ('Preescolar y Kínder SEP Federico Froebel GAM ★ 4.9 · $3,600'), aligned 155c fact-led description adding lectoescritura & RVOE 09050141, and updated dateModified to 2026-12-15.",
+    "Cognitive Translation, H2 Accents & Dead-Click Hygiene (website/preescolar-stem-3-a-6-anos.html): Clarified Dones de Froebel as bloques manipulativos STEM, accented Kínder 1/2/3 SEP H2 headings, and added data-ux-ignore-dead on the collapsible table/cotizador card and #simulador-egreso-primaria.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 for /preescolar-stem-3-a-6-anos and locked it until 2027-01-12 (26 ledger entries; 19 active locked URLs)."
   ]
 }
