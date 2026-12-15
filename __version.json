@@ -1,11 +1,11 @@
 {
-  "version": "2.1.98",
-  "cycle": 98,
-  "deployedAt": "2026-12-15T02:05:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /instalaciones-y-seguridad Fotos Push, CCTV Claim Gate Cleanup & Dead-Click Hygiene",
+  "version": "2.1.99",
+  "cycle": 99,
+  "deployedAt": "2026-12-15T06:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + /maternal-bilingue-1-a-3-anos Striking Distance 56c Push & Claim Gate Cleanup",
   "highlights": [
-    "/instalaciones-y-seguridad SERP Fotos & Striking Distance Push (website/instalaciones-y-seguridad.html): Updated 1:1 Title to 60c ('Fotos e Instalaciones Jardín de Niños Federico Froebel ★ 4.9'), aligned 158c Description, and updated WebPage.dateModified to 2026-12-15.",
-    "CCTV Claim Gate Cleanup & UX Dead-Click Hygiene (website/instalaciones-y-seguridad.html): Removed all 'CCTV 24/7' and 'Seguridad Total' ambiguities across metadata, FAQPage JSON-LD, protocol cards, checklist, and Fit/No-Fit block, and added data-ux-ignore-dead on protocol table and #verificador-visita-seguridad cards.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 for /instalaciones-y-seguridad and locked it until 2027-01-12 (23 ledger entries; 16 URLs active in cooldown)."
+    "/maternal-bilingue-1-a-3-anos SERP & Claim Gate Optimization (website/maternal-bilingue-1-a-3-anos.html): Fixed 63c mobile title truncation to 56c ('Maternal Bilingüe y Guardería Froebel GAM ★ 4.9 · $3,600'), removed subjective 'alternativa superior' in 155c 1:1 Description (adding 'aceptamos pañal' & 'inglés diario') and body copy, and updated WebPage.dateModified to 2026-12-15.",
+    "Collapsible Card Dead-Click Hygiene (website/maternal-bilingue-1-a-3-anos.html): Added data-ux-ignore-dead on the L339 collapsible routine/cotizador wrapper card while preserving simulator hygiene and 3:3 FAQ parity.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 for /maternal-bilingue-1-a-3-anos and locked it until 2027-01-12 (24 ledger entries; 17 URLs active in cooldown)."
   ]
 }
