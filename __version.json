@@ -1,11 +1,11 @@
 {
-  "version": "2.1.101",
-  "cycle": 101,
-  "deployedAt": "2026-12-15T14:05:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Preescolar SEP 59c CTR Push, Cognitive Translation & Simulator Hygiene",
+  "version": "2.1.102",
+  "cycle": 102,
+  "deployedAt": "2026-12-15T18:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Blog Guía GAM Indexing Recovery, 55c Anti-Cannibalization & Pirámide Invertida",
   "highlights": [
-    "Preescolar & Kínder SEP SERP 59c CTR Uplift & 1:1 Schema (website/preescolar-stem-3-a-6-anos.html): Fixed 66c truncated title to 59c ('Preescolar y Kínder SEP Federico Froebel GAM ★ 4.9 · $3,600'), aligned 155c fact-led description adding lectoescritura & RVOE 09050141, and updated dateModified to 2026-12-15.",
-    "Cognitive Translation, H2 Accents & Dead-Click Hygiene (website/preescolar-stem-3-a-6-anos.html): Clarified Dones de Froebel as bloques manipulativos STEM, accented Kínder 1/2/3 SEP H2 headings, and added data-ux-ignore-dead on the collapsible table/cotizador card and #simulador-egreso-primaria.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 for /preescolar-stem-3-a-6-anos and locked it until 2027-01-12 (26 ledger entries; 19 active locked URLs)."
+    "GAM Guide Indexing Recovery & 1:1 Schema Parity (website/blog/como-elegir-el-mejor-kinder-en-gustavo-a-madero-y-zona-oriente.html): Shifted 64c superlative title to 55c informational buyer's guide ('Cómo Elegir Kínder en Gustavo A. Madero | Checklist SEP'), aligned 147c fact-led Meta across Title/OG/Twitter/WebPage/BlogPosting, and updated dateModified to 2026-12-15.",
+    "Claim Gate, Pirámide Invertida & Dead-Click Hygiene (website/blog/como-elegir-el-mejor-kinder-en-gustavo-a-madero-y-zona-oriente.html): Cleaned superlative/cliché wording in H1, Breadcrumb, FAQ answer & JS verdict; added 55w Pirámide Invertida direct answer, cognitive translation for Dones de Froebel, and data-ux-ignore-dead on hero image and #evaluador-kinder-gam.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 and locked until 2027-01-12 (27 ledger entries; 20 active locked URLs — all 23 URLs now protected by cooldown or attribution window until 2026-12-17)."
   ]
 }
