@@ -1,11 +1,11 @@
 {
-  "version": "2.1.102",
-  "cycle": 102,
-  "deployedAt": "2026-12-15T18:05:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Blog Guía GAM Indexing Recovery, 55c Anti-Cannibalization & Pirámide Invertida",
+  "version": "2.1.103",
+  "cycle": 103,
+  "deployedAt": "2026-12-17T02:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Nueva Tenochtitlán Page-2→Page-1 57c CTR Push, SVG Fix & UX Hygiene",
   "highlights": [
-    "GAM Guide Indexing Recovery & 1:1 Schema Parity (website/blog/como-elegir-el-mejor-kinder-en-gustavo-a-madero-y-zona-oriente.html): Shifted 64c superlative title to 55c informational buyer's guide ('Cómo Elegir Kínder en Gustavo A. Madero | Checklist SEP'), aligned 147c fact-led Meta across Title/OG/Twitter/WebPage/BlogPosting, and updated dateModified to 2026-12-15.",
-    "Claim Gate, Pirámide Invertida & Dead-Click Hygiene (website/blog/como-elegir-el-mejor-kinder-en-gustavo-a-madero-y-zona-oriente.html): Cleaned superlative/cliché wording in H1, Breadcrumb, FAQ answer & JS verdict; added 55w Pirámide Invertida direct answer, cognitive translation for Dones de Froebel, and data-ux-ignore-dead on hero image and #evaluador-kinder-gam.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-15 and locked until 2027-01-12 (27 ledger entries; 20 active locked URLs — all 23 URLs now protected by cooldown or attribution window until 2026-12-17)."
+    "Nueva Tenochtitlán Striking Distance & 1:1 Schema Parity (website/colegio-cerca-de-mi/nueva-tenochtitlan/index.html): Aligned 57c Title ('Kínder y Maternal Nueva Tenochtitlán ★ 4.9 | SEP · $3,600') adding ★ 4.9 & SEP, updated 153c description with ratio 1:8/1:15 & STEM, and bumped dateModified to 2026-12-17.",
+    "SVG Bugfix, Cognitive Translation & Dead-Click Hygiene (website/colegio-cerca-de-mi/nueva-tenochtitlan/index.html): Fixed malformed Google Reviews SVG xmlns attribute, clarified Dones de Froebel as bloques geométricos manipulativos STEM, and added data-ux-ignore-dead on hero image and interactive .card wrappers.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-17 and locked until 2027-01-14 (28 ledger entries; 19 active locked URLs — /colegio-cerca-de-mi/gertrudis-sanchez/ queued for Cycle #214)."
   ]
 }
