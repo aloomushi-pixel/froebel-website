@@ -1,11 +1,11 @@
 {
-  "version": "2.1.103",
-  "cycle": 103,
-  "deployedAt": "2026-12-17T02:05:00.000Z",
-  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Nueva Tenochtitlán Page-2→Page-1 57c CTR Push, SVG Fix & UX Hygiene",
+  "version": "2.1.104",
+  "cycle": 104,
+  "deployedAt": "2026-12-17T06:05:00.000Z",
+  "standard": "PROMPT_MAESTRO_V2.1 + SKILL_SEO_JRGC_202611_v3.0 + Gertrudis Sánchez Page-1 56c CTR Push, SVG Fix & UX Hygiene",
   "highlights": [
-    "Nueva Tenochtitlán Striking Distance & 1:1 Schema Parity (website/colegio-cerca-de-mi/nueva-tenochtitlan/index.html): Aligned 57c Title ('Kínder y Maternal Nueva Tenochtitlán ★ 4.9 | SEP · $3,600') adding ★ 4.9 & SEP, updated 153c description with ratio 1:8/1:15 & STEM, and bumped dateModified to 2026-12-17.",
-    "SVG Bugfix, Cognitive Translation & Dead-Click Hygiene (website/colegio-cerca-de-mi/nueva-tenochtitlan/index.html): Fixed malformed Google Reviews SVG xmlns attribute, clarified Dones de Froebel as bloques geométricos manipulativos STEM, and added data-ux-ignore-dead on hero image and interactive .card wrappers.",
-    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-17 and locked until 2027-01-14 (28 ledger entries; 19 active locked URLs — /colegio-cerca-de-mi/gertrudis-sanchez/ queued for Cycle #214)."
+    "Gertrudis Sánchez Page-1 CTR Push & 1:1 Schema Parity (website/colegio-cerca-de-mi/gertrudis-sanchez/index.html): Fixed 63c SERP title truncation to 56c ('Kínder y Maternal Gertrudis Sánchez ★ 4.9 | SEP · $3,600'), aligned 155c meta description with ratio 1:8/1:15 & STEM, and bumped dateModified to 2026-12-17.",
+    "SVG Bugfix, Cognitive Translation & Dead-Click Hygiene (website/colegio-cerca-de-mi/gertrudis-sanchez/index.html + 3 colonias): Fixed malformed Google Reviews SVG xmlns site-wide (23/23 clean, adding exempt hygiene fix on Peñón de los Baños, Romero Rubio & San Juan de Aragón), clarified Dones de Froebel as bloques geométricos manipulativos sin pantallas, and added data-ux-ignore-dead on hero image and interactive .card wrappers.",
+    "Governance & Freshness Sync (website/sitemap.xml & cooldown ledger): Updated lastmod to 2026-12-17 and locked until 2027-01-14 (29 ledger entries, 20 active locked URLs — next unlock 2026-12-18)."
   ]
 }
